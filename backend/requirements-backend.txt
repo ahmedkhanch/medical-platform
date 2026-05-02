@@ -1,0 +1,42 @@
+# ── Web framework ────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9      # fichiers upload
+
+# ── WebSocket (bus MCP) ──────────────────────────────────────
+websockets==12.0
+
+# ── Auth / JWT ───────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+bcrypt==4.1.2
+passlib[bcrypt]==1.7.4
+
+# ── Base de données ──────────────────────────────────────────
+aiosqlite==0.20.0            # SQLite async (dev)
+# asyncpg==0.29.0            # PostgreSQL async (prod — décommenter)
+# sqlalchemy[asyncio]==2.0.30 # ORM (optionnel)
+
+# ── HTTP async (LLM, push notifications) ─────────────────────
+aiohttp==3.9.5
+
+# ── Variables d'environnement ────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Validation ───────────────────────────────────────────────
+pydantic[email]==2.7.1       # EmailStr dans les schémas
+
+# ── Logging ──────────────────────────────────────────────────
+# (stdlib logging utilisé directement)
+
+# ── Optionnel — décommenter selon les agents utilisés ────────
+# langchain-community==0.2.4
+# langchain-ollama==0.1.1
+# langchain-chroma==0.1.1
+# langchain-text-splitters==0.2.1
+# chromadb==0.5.0
+# SpeechRecognition==3.10.3
+# pyttsx3==2.90
+# Pillow==10.3.0
+# matplotlib==3.8.4
+# numpy==1.26.4
+# requests==2.31.0

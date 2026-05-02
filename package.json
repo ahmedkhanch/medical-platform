@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@react-native-community/slider": "5.1.2",
+    "expo-file-system": "^55.0.16",
+    "expo-image-picker": "^55.0.18",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "^5.9.3"
+  }
+}

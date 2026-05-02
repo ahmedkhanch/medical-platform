@@ -1,0 +1,63 @@
+ollama
+torch
+torchvision
+numpy
+opencv-python
+matplotlib
+scikit-learn
+pdfplumber
+pymupdf
+albumentations
+langchain-text-splitters
+flask
+torchaudio
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+sentence-transformers
+pypdf
+
+# FastAPI
+fastapi
+uvicorn[standard]
+aiosqlite
+pydantic
+python-multipart
+
+# WebSockets
+websockets
+
+# HTTP
+aiohttp
+requests
+
+# JWT
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Utils
+python-dotenv
+pytz
+
+# Security / auth
+bcrypt
+python-jose
+
+
+# Speech & audio
+SpeechRecognition
+pyttsx3
+
+# AI / ML / CV
+openai 
+scikit-image 
+tqdm 
+imagehash 
+opencv-python 
+Pillow
+
+aiofiles
+pydantic[email]

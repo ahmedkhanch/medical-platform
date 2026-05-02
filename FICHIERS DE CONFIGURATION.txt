@@ -1,0 +1,16 @@
+# Security
+SECRET_KEY=your-secret-key-here-change-in-production
+JWT_SECRET_KEY=your-jwt-secret-key
+
+# MCP Bus
+MCP_BUS_URI=ws://localhost:8765
+
+# Ollama
+OLLAMA_URL=http://localhost:11434
+
+# Database
+DATABASE_URL=sqlite:///./data/databases/medical.db
+
+# Sfax coordinates
+SFAX_LAT=34.740
+SFAX_LNG=10.760

@@ -1,0 +1,14 @@
+{
+  "medical_terms.json": {
+    "hypertension": "L'hypertension artérielle est une pression trop élevée du sang dans les artères. Elle augmente les risques de maladies cardiovasculaires.",
+    "diabète": "Le diabète est une maladie chronique caractérisée par un taux de sucre trop élevé dans le sang.",
+    "migraine": "La migraine est un mal de tête intense, souvent pulsatile, pouvant durer de 4 à 72 heures.",
+    "allergie": "L'allergie est une réaction excessive du système immunitaire à une substance étrangère (allergène)."
+  },
+  
+  "faq_medical.json": {
+    "Comment prendre rendez-vous ?": "Vous pouvez prendre rendez-vous directement depuis notre application, dans l'onglet 'Rendez-vous'. Sélectionnez le médecin, la date et l'heure qui vous conviennent.",
+    "Que faire en cas de fièvre ?": "Reposez-vous, buvez beaucoup d'eau. Si la fièvre dépasse 39°C ou dure plus de 3 jours, consultez un médecin.",
+    "Les consultations sont-elles remboursées ?": "Les consultations chez les médecins conventionnés sont remboursées par la CNAM/CNSS selon les taux en vigueur. Présentez votre carte d'assuré."
+  }
+}
